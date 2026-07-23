@@ -1,0 +1,4 @@
+items:
+  STONE: {buy: 1.0, sell: 0.15}
+  OAK_PLANKS: {buy: 2.0, sell: 0.25}
+  GLASS: {buy: 3.0, sell: 0.4}

@@ -1,0 +1,5 @@
+economy:
+  starting-balance: 1000.0
+  symbol: "€"
+  allow-decimals: true
+  allow-negative: false

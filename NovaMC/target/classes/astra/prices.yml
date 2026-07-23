@@ -1,0 +1,15 @@
+items:
+  ASTRA_HELMET: {price: 2500}
+  ASTRA_CHESTPLATE: {price: 4000}
+  ASTRA_LEGGINGS: {price: 3500}
+  ASTRA_BOOTS: {price: 2200}
+  ASTRA_PICKAXE: {price: 5000}
+  ASTRA_SWORD: {price: 4500}
+  ASTRA_AXE: {price: 4200}
+spawners:
+  PIG: {price: 500}
+  ZOMBIE: {price: 1200}
+  SKELETON: {price: 1350}
+  SPIDER: {price: 1500}
+  CREEPER: {price: 2200}
+  BLAZE: {price: 2800}

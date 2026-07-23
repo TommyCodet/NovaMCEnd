@@ -1,0 +1,2 @@
+package de.txmmy.novamc.astra; import de.txmmy.novamc.storage.Database; import java.util.UUID;
+public final class AstraManager {private final Database db; public AstraManager(Database d){db=d;} public long balance(UUID u){return db.account(u).astra();} public boolean take(UUID u,long a){if(a<0||balance(u)<a)return false;db.setAstra(u,balance(u)-a);return true;} public void give(UUID u,long a){if(a>0)db.setAstra(u,balance(u)+a);} public void set(UUID u,long a){db.setAstra(u,a);} }

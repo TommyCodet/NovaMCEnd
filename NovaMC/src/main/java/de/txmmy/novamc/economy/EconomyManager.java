@@ -1,0 +1,2 @@
+package de.txmmy.novamc.economy; import de.txmmy.novamc.storage.Database; import java.util.UUID;
+public final class EconomyManager {private final Database db; public EconomyManager(Database d){db=d;} public double balance(UUID u){return db.account(u).coins();} public boolean withdraw(UUID u,double a){if(a<0||balance(u)<a)return false;db.setCoins(u,balance(u)-a);return true;} public boolean deposit(UUID u,double a){if(a<0)return false;db.setCoins(u,balance(u)+a);return true;} public void set(UUID u,double a){db.setCoins(u,a);} }

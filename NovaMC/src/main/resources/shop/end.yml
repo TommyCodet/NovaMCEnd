@@ -1,0 +1,3 @@
+items:
+  END_STONE: {buy: 3.0, sell: 0.5}
+  CHORUS_FRUIT: {buy: 8.0, sell: 2.0}

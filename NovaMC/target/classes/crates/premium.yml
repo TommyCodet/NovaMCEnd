@@ -1,0 +1,12 @@
+title: "&bPremium Crate"
+rewards:
+  diamonds:
+    icon: DIAMOND
+    items:
+      - "DIAMOND:8"
+      - "EMERALD:12"
+  resources:
+    icon: IRON_BLOCK
+    items:
+      - "IRON_INGOT:64"
+      - "GOLD_INGOT:32"

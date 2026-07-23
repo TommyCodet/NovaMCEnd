@@ -1,0 +1,7 @@
+reward:
+  amount: 3
+  interval-seconds: 120
+resume-timer: false
+warp: {}
+pos1: {}
+pos2: {}

@@ -1,0 +1,34 @@
+name: NovaMC
+version: 6.1.0
+main: de.txmmy.novamc.NovaMCPlugin
+api-version: '1.21'
+author: Txmmy
+depend: [Vault]
+softdepend: [PlaceholderAPI, WorldEdit, Multiverse-Core]
+commands:
+  money: {usage: /money [spieler], permission: novamc.money.use}
+  pay: {usage: /pay <spieler> <betrag>, permission: novamc.pay}
+  astra: {usage: /astra [spieler|give|take|set], permission: novamc.astra.use}
+  afk: {usage: /afk [setwarp|pos1|pos2|info], permission: novamc.afk.use}
+  sell: {usage: /sell, permission: novamc.sell}
+  shop: {usage: /shop, permission: novamc.shop}
+  astrashop: {usage: /astrashop, permission: novamc.astra.shop}
+  crate: {usage: /crate set <premium|elite|legend>, permission: novamc.crate.admin}
+  crates: {usage: /crates, permission: novamc.crates}
+  key: {usage: /key <spieler> <typ> [menge], permission: novamc.key.admin}
+  keyall: {usage: /keyall <typ> [menge], permission: novamc.key.admin}
+permissions:
+  novamc.money.use: {default: true}
+  novamc.money.others: {default: op}
+  novamc.pay: {default: true}
+  novamc.astra.use: {default: true}
+  novamc.astra.others: {default: op}
+  novamc.astra.admin: {default: op}
+  novamc.astra.shop: {default: true}
+  novamc.afk.use: {default: true}
+  novamc.afk.admin: {default: op}
+  novamc.sell: {default: true}
+  novamc.shop: {default: true}
+  novamc.crates: {default: true}
+  novamc.crate.admin: {default: op}
+  novamc.key.admin: {default: op}

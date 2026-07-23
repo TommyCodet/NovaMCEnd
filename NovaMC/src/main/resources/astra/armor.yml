@@ -1,0 +1,7 @@
+effects:
+  helmet: {type: NIGHT_VISION, amplifier: 0}
+  chestplate: {type: REGENERATION, amplifier: 0}
+  leggings: {type: FIRE_RESISTANCE, amplifier: 0}
+  boots: {type: SPEED, amplifier: 0}
+  set-strength: {type: STRENGTH, amplifier: 0}
+  set-absorption: {type: ABSORPTION, amplifier: 0}

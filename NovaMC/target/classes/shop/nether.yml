@@ -1,0 +1,3 @@
+items:
+  NETHERRACK: {buy: 1.0, sell: 0.1}
+  BLAZE_ROD: {buy: 35.0, sell: 12.0}
